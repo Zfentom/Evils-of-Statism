@@ -1,7 +1,18 @@
 import { defineConfig } from 'vitepress'
+import { compression } from 'vite-plugin-compression2'
+
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  vite: {
+    plugins: [
+    compression({
+     algorithms: ['brotliCompress'],
+     threshold: 1024,
+    })
+  ],
+},
+
   title: "Evils of Statism",
   description: "Arguments for why Statism is Evil",
   themeConfig: {
@@ -47,10 +58,10 @@ export default defineConfig({
     ],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/Zfentom/Evils-of-Statism.git' }
     ]
   },
   head: [
-    ['link', { rel: 'icon', href: '/scale.svg', type: 'image/svg+xml' }],
+    ['link', { rel: 'icon', href: '/public/scale.svg', type: 'image/svg+xml' }],
   ]
 })
