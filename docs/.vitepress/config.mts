@@ -4,6 +4,7 @@ import { compression } from 'vite-plugin-compression2'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  base: "/Evils-of-Statism/",
   vite: {
     plugins: [
     compression({
@@ -62,6 +63,5 @@ export default defineConfig({
     ]
   },
   head: [
-    ['link', { rel: 'icon', href: '/public/scale.svg', type: 'image/svg+xml' }],
-  ]
+    ['link', { rel: 'icon', href: '/scale.svg', type: 'image/svg+xml' }],  ]
 })
