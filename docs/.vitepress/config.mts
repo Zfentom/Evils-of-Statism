@@ -63,5 +63,6 @@ export default defineConfig({
     ]
   },
   head: [
-    ['link', { rel: 'icon', href: '/scale.svg', type: 'image/svg+xml' }],  ]
+        ['link', { rel: 'icon', href: '/Evils-of-Statism/scale.svg', type: 'image/svg+xml' }]
+  ]
 })
