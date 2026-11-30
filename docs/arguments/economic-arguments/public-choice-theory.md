@@ -1,0 +1,9 @@
+# 2.8 Public Choice Theory
+
+> "As James Buchanan artfully defined it, public choice is 'politics without romance.' The wishful thinking it displaced presumes that participants in the political sphere aspire to promote the common good. In the conventional 'public interest' view, public officials are portrayed as benevolent 'public servants' who faithfully carry out the 'will of the people.' In tending to the public's business, voters, politicians, and policymakers are supposed somehow to rise above their own parochial concerns. In modeling the behavior of individuals as driven by the goal of utility maximization, which is economics jargon for a personal sense of well-being, economists do not deny that people care about their families, friends, and community. But public choice, like the economic model of rational behavior on which it rests, assumes that people are guided chiefly by their own self-interests and, more important, that the motivations of people in the political process are no different from those of people in the steak, housing, or car market. They are the same human beings, after all. As such, voters 'vote their pocketbooks,' supporting candidates and ballot propositions they think will make them personally better off. Bureaucrats strive to advance their own careers, and politicians seek election or reelection to office."
+>
+> - William F. Shughart II (on James Buchanan)
+
+## How Does This Affect the State?
+
+This helps explain why rent-seeking and regulatory capture occur. People do not suddenly become selfless saints the moment they enter government office. Political actors and interest groups have strong personal incentives to influence government decisions for their own benefit, even when those decisions come at the expense of the general public.

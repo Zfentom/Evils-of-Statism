@@ -1,0 +1,56 @@
+import { defineConfig } from 'vitepress'
+
+// https://vitepress.dev/reference/site-config
+export default defineConfig({
+  title: "Evils of Statism",
+  description: "Arguments for why Statism is Evil",
+  themeConfig: {
+    // https://vitepress.dev/reference/default-theme-config
+    nav: [
+      { text: 'Home', link: '/' },
+    //  { text: 'Examples', link: '/markdown-examples' }
+    ],
+
+    sidebar: [
+      {
+        text: 'Arguments',
+        items: [
+          { text: 'Legal Positivism', link: '/arguments/legal-arguments/legal-positivism', 
+            items: [
+              { text: 'Unjust Taxation', link: '/arguments/legal-arguments/unjust-taxation'},
+              { text: 'Violation of Freedom', link: '/arguments/legal-arguments/violation-of-freedom'}
+            ]
+          }, 
+          { text: 'Economics', link: 'arguments/economic-arguments/economics',
+            items: [
+              { text: 'ECP', link: 'arguments/economic-arguments/ecp'},
+              { text: 'Local Knowledge Problem', link: 'arguments/economic-arguments/local-knowledge-problem'},
+              { text: 'Market Distortions', link: 'arguments/economic-arguments/market-distortions'},
+              { text: 'Regulatory Costs', link: 'arguments/economic-arguments/regulatory-costs'},
+              { text: 'Rent Seeking', link: 'arguments/economic-arguments/rent-seeking'},
+              { text: 'Monopolies', link: 'arguments/economic-arguments/monopolies'},
+              { text: 'Regulatory Capture', link: 'arguments/economic-arguments/regulatory-caputure'},
+              { text: 'Public Choice Theory', link: 'arguments/economic-arguments/public-choice-theory'},
+              { text: 'Inflation and Monetary Policy', link: 'arguments/economic-arguments/inflation-and-monetary-policy'}
+            ]
+          },
+          {
+            text: 'Political Authority and Individual Rights', link: 'arguments/authority-and-rights/political-authority-and-individual-rights',
+            items: [
+              { text: 'Consent and Coercion', link: 'arguments/authority-and-rights/consent-and-coercion' },
+              { text: 'Monopoly on Force', link: 'arguments/authority-and-rights/monopoly-on-force' },
+              { text: 'Taxation', link: 'arguments/authority-and-rights/taxation' }
+            ]
+          }
+        ]
+      }
+    ],
+
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+    ]
+  },
+  head: [
+    ['link', { rel: 'icon', href: '/scale.svg', type: 'image/svg+xml' }],
+  ]
+})
