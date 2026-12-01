@@ -12,7 +12,7 @@ hero:
       link: /definition
     - theme: alt
       text: Github Source
-      link: localhost
+      link: https://github.com/Zfentom/Evils-of-Statism
 
 features:
   - title: The Myth of Consent
