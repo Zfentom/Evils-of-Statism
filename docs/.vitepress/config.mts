@@ -3,6 +3,9 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   base: "/Evils-of-Statism/",
   cleanUrls: true,
+  sitemap: {
+    hostname: 'https://zfentom.github.io/Evils-of-Statism/'
+  },
   vite: {
     build: {
       cssMinify: 'lightningcss', // or 'esbuild'
