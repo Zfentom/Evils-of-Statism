@@ -1,16 +1,14 @@
 import { defineConfig } from 'vitepress'
-import { compression } from 'vite-plugin-compression2'
-
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   base: "/Evils-of-Statism/",
+  cleanUrls: true,
   vite: {
-    plugins: [
-    compression({
-     algorithms: ['brotliCompress'],
-     threshold: 1024,
-    })
-  ],
+    build: {
+      cssMinify: 'lightningcss', // or 'esbuild'
+      target: 'esnext',
+      sourcemap: false,
+    }
 },
 
   title: "Evils of Statism",
