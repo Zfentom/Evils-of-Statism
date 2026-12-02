@@ -1,7 +1,6 @@
 import { defineConfig } from 'vitepress'
 import { compression } from 'vite-plugin-compression2'
 
-
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   base: "/Evils-of-Statism/",
@@ -53,7 +52,8 @@ export default defineConfig({
               { text: 'Monopoly on Force', link: 'arguments/authority-and-rights/monopoly-on-force' },
               { text: 'Taxation', link: 'arguments/authority-and-rights/taxation' }
             ]
-          }
+          },
+          { text: 'Conclusion', link: 'arguments/conclusion' }
         ]
       }
     ],

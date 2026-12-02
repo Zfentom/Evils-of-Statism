@@ -1,38 +1,29 @@
 {
-  "hash": "baa97000",
-  "configHash": "4b50d434",
+  "hash": "00d743e6",
+  "configHash": "61437726",
   "lockfileHash": "a6440637",
-  "browserHash": "f4d3de1f",
+  "browserHash": "3f18a89f",
   "optimized": {
     "vue": {
       "src": "../../../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
       "file": "vue.js",
-      "fileHash": "76a651be",
+      "fileHash": "b2ae699b",
       "needsInterop": false
     },
     "vitepress > @vue/devtools-api": {
       "src": "../../../../node_modules/@vue/devtools-api/dist/index.js",
       "file": "vitepress___@vue_devtools-api.js",
-      "fileHash": "db0abd76",
+      "fileHash": "ce3dcb75",
       "needsInterop": false
     },
     "vitepress > @vueuse/core": {
       "src": "../../../../node_modules/@vueuse/core/index.mjs",
       "file": "vitepress___@vueuse_core.js",
-      "fileHash": "df9ec441",
-      "needsInterop": false
-    },
-    "@theme/index": {
-      "src": "../../../../node_modules/vitepress/dist/client/theme-default/index.js",
-      "file": "@theme_index.js",
-      "fileHash": "1ccf9c3d",
+      "fileHash": "ced0c878",
       "needsInterop": false
     }
   },
   "chunks": {
-    "chunk-PPLBJZOJ": {
-      "file": "chunk-PPLBJZOJ.js"
-    },
     "chunk-G7FISRJ5": {
       "file": "chunk-G7FISRJ5.js"
     }
