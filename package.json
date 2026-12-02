@@ -5,6 +5,7 @@
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
+    "lightningcss": "^1.33.0",
     "vitepress": "^1.6.4"
   }
 }
