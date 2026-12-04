@@ -8,6 +8,12 @@ Across each of these areas, the evidence points to the same result: the state is
 
 ## The Path Forward
 
-Removing the state does not mean removing order, law, or cooperation. In a free society built on private property and voluntary exchange, rules and services are provided peacefully through competition and mutual agreement rather than force. True justice and prosperity begin when individuals are free to live and trade without a coercive monopoly standing above them.
+Removing the state does not mean removing order, law, or cooperation. Anarcho-capitalism replaces political rule with three foundational pillars:
+
+* **Objective Law:** Rules are grounded in self-ownership, private property, and the Non-Aggression Principle rather than political decrees.
+* **Free-Market Efficiency:** Without regulatory barriers or central planning, open competition delivers better goods and services at lower costs.
+* **Voluntary Cooperation:** People keep full control over their resources and support one another through mutual aid and consensual exchange rather than forced taxation.
+
+True justice and prosperity begin when individuals are free to live and trade without a coercive monopoly standing above them.
 
 > - *Those who do not respect property rights do not deserve any rights to begin with*

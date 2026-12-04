@@ -56,8 +56,7 @@ export default defineConfigWithTheme<ThemeConfig>({  extends: baseConfig,
               { text: 'Monopoly on Force', link: 'arguments/authority-and-rights/monopoly-on-force' },
               { text: 'Taxation', link: 'arguments/authority-and-rights/taxation' }
             ]
-          },
-          { text: 'Conclusion', link: 'arguments/conclusion' }
+          }
         ]
       },
       {
@@ -70,6 +69,7 @@ export default defineConfigWithTheme<ThemeConfig>({  extends: baseConfig,
               { text: 'Voluntary Cooperation ', link: '/arguments/alternatives/voluntary-cooperation'}
             ]
           },
+          { text: 'Conclusion', link: 'arguments/conclusion' }
         ]
       }
     ],
