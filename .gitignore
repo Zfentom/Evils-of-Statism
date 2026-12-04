@@ -1,5 +1,25 @@
+# Dependencies
 node_modules/
-docs/.vitepress/dist/
+
+# VitePress build & cache (covers both root and docs/ setups)
+.vitepress/dist/
 .vitepress/cache/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
 dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS & Editor files
 .DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

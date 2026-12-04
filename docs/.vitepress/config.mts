@@ -56,6 +56,17 @@ export default defineConfig({
           },
           { text: 'Conclusion', link: 'arguments/conclusion' }
         ]
+      },
+      {
+        text: 'Alternative',
+        items: [
+          { text: 'Anaracho-Capitalism', link: '/arguments/alternatives/anarcho-capitalism', 
+            items: [
+              { text: 'Objective Law and Natural Rights', link: '/arguments/alternatives/objective-law-natural-rights'},
+              { text: 'Free-Market Efficiency', link: '/arguments/alternatives/free-market-efficiency'}
+            ]
+          },
+        ]
       }
     ],
 
