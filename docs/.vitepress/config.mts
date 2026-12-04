@@ -1,6 +1,9 @@
-import { defineConfig } from 'vitepress'
+import { defineConfigWithTheme } from 'vitepress'
+import baseConfig from 'vitepress-carbon/config'
+import type { ThemeConfig } from 'vitepress-carbon/config'
+
 // https://vitepress.dev/reference/site-config
-export default defineConfig({
+export default defineConfigWithTheme<ThemeConfig>({  extends: baseConfig,
   base: "/Evils-of-Statism/",
   cleanUrls: true,
   sitemap: {

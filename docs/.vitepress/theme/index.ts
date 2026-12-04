@@ -1,4 +1,4 @@
-import DefaultTheme from 'vitepress/theme'
+import { VPCarbon } from 'vitepress-carbon'
 import './style.css'
 
-export default DefaultTheme
+export default VPCarbon
