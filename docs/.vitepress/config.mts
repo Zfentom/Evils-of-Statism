@@ -28,7 +28,7 @@ export default defineConfigWithTheme<ThemeConfig>({  extends: baseConfig,
 
     sidebar: [
       {
-        text: 'Arguments',
+        text: 'Arguments Against',
         items: [
           { text: 'Legal Positivism', link: '/arguments/legal-arguments/legal-positivism', 
             items: [
@@ -66,7 +66,8 @@ export default defineConfigWithTheme<ThemeConfig>({  extends: baseConfig,
           { text: 'Anaracho-Capitalism', link: '/arguments/alternatives/anarcho-capitalism', 
             items: [
               { text: 'Objective Law and Natural Rights', link: '/arguments/alternatives/objective-law-natural-rights'},
-              { text: 'Free-Market Efficiency', link: '/arguments/alternatives/free-market-efficiency'}
+              { text: 'Free-Market Efficiency', link: '/arguments/alternatives/free-market-efficiency'},
+              { text: 'Voluntary Cooperation ', link: '/arguments/alternatives/voluntary-cooperation'}
             ]
           },
         ]
