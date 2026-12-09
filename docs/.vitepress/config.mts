@@ -66,7 +66,8 @@ export default defineConfigWithTheme<ThemeConfig>({  extends: baseConfig,
             items: [
               { text: 'Objective Law and Natural Rights', link: '/arguments/alternatives/objective-law-natural-rights'},
               { text: 'Free-Market Efficiency', link: '/arguments/alternatives/free-market-efficiency'},
-              { text: 'Voluntary Cooperation ', link: '/arguments/alternatives/voluntary-cooperation'}
+              { text: 'Voluntary Cooperation ', link: '/arguments/alternatives/voluntary-cooperation'},
+              { text: 'Common Misconceptions', link: '/arguments/alternatives/common-misconceptions' }
             ]
           },
           { text: 'Conclusion', link: 'arguments/conclusion' }

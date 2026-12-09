@@ -1,8 +1,11 @@
 @font-face {
-  font-family: 'MyFont';
-  src: url('/Evils-of-Statism/fonts/myfont.woff2') format('woff2'); 
+  font-family: 'IBM Plex Sans';
+  src: url('/Evils-of-Statism/fonts/IBMPlexSans-Italic-VariableFont_wdth,wght.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 100 700;
+  font-display: swap;
 }
 
 :root {
-  --vp-font-family-base: 'MyFont', sans-serif;
+  --vp-font-family-base: 'IBM Plex Sans', sans-serif;
 }
