@@ -23,6 +23,6 @@ features:
     link: /arguments/economic-arguments/economics
   - title: Public Goods Without the State
     details: Answering "who will build the roads?" See how voluntary markets and private property handle infrastructure, defense, and law.
-    link: /arguments/alternatives
+    link: /arguments/alternatives/common-misconceptions
 ---
 

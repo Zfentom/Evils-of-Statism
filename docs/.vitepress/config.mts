@@ -26,35 +26,40 @@ export default defineConfigWithTheme<ThemeConfig>({  extends: baseConfig,
     //  { text: 'Examples', link: '/markdown-examples' }
     ],
 
-    sidebar: [
+sidebar: [
       {
         text: 'Arguments Against',
         items: [
-          { text: 'Legal Positivism', link: '/arguments/legal-arguments/legal-positivism', 
+          {
+            text: 'Legal Positivism',
+            link: '/arguments/legal-arguments/legal-positivism',
             items: [
-              { text: 'Unjust Taxation', link: '/arguments/legal-arguments/unjust-taxation'},
-              { text: 'Violation of Freedom', link: '/arguments/legal-arguments/violation-of-freedom'}
-            ]
-          }, 
-          { text: 'Economics', link: 'arguments/economic-arguments/economics',
-            items: [
-              { text: 'ECP', link: 'arguments/economic-arguments/ecp'},
-              { text: 'Local Knowledge Problem', link: 'arguments/economic-arguments/local-knowledge-problem'},
-              { text: 'Market Distortions', link: 'arguments/economic-arguments/market-distortions'},
-              { text: 'Regulatory Costs', link: 'arguments/economic-arguments/regulatory-costs'},
-              { text: 'Rent Seeking', link: 'arguments/economic-arguments/rent-seeking'},
-              { text: 'Monopolies', link: 'arguments/economic-arguments/monopolies'},
-              { text: 'Regulatory Capture', link: 'arguments/economic-arguments/regulatory-caputure'},
-              { text: 'Public Choice Theory', link: 'arguments/economic-arguments/public-choice-theory'},
-              { text: 'Inflation and Monetary Policy', link: 'arguments/economic-arguments/inflation-and-monetary-policy'}
+              { text: 'Unjust Taxation', link: '/arguments/legal-arguments/unjust-taxation' },
+              { text: 'Violation of Freedom', link: '/arguments/legal-arguments/violation-of-freedom' }
             ]
           },
           {
-            text: 'Political Authority and Individual Rights', link: 'arguments/authority-and-rights/political-authority-and-individual-rights',
+            text: 'Economics',
+            link: '/arguments/economic-arguments/economics',
             items: [
-              { text: 'Consent and Coercion', link: 'arguments/authority-and-rights/consent-and-coercion' },
-              { text: 'Monopoly on Force', link: 'arguments/authority-and-rights/monopoly-on-force' },
-              { text: 'Taxation', link: 'arguments/authority-and-rights/taxation' }
+              { text: 'ECP', link: '/arguments/economic-arguments/ecp' },
+              { text: 'Local Knowledge Problem', link: '/arguments/economic-arguments/local-knowledge-problem' },
+              { text: 'Market Distortions', link: '/arguments/economic-arguments/market-distortions' },
+              { text: 'Regulatory Costs', link: '/arguments/economic-arguments/regulatory-costs' },
+              { text: 'Rent Seeking', link: '/arguments/economic-arguments/rent-seeking' },
+              { text: 'Monopolies', link: '/arguments/economic-arguments/monopolies' },
+              { text: 'Regulatory Capture', link: '/arguments/economic-arguments/regulatory-caputure' },
+              { text: 'Public Choice Theory', link: '/arguments/economic-arguments/public-choice-theory' },
+              { text: 'Inflation and Monetary Policy', link: '/arguments/economic-arguments/inflation-and-monetary-policy' }
+            ]
+          },
+          {
+            text: 'Political Authority and Individual Rights',
+            link: '/arguments/authority-and-rights/political-authority-and-individual-rights',
+            items: [
+              { text: 'Consent and Coercion', link: '/arguments/authority-and-rights/consent-and-coercion' },
+              { text: 'Monopoly on Force', link: '/arguments/authority-and-rights/monopoly-on-force' },
+              { text: 'Taxation', link: '/arguments/authority-and-rights/taxation' }
             ]
           }
         ]
@@ -62,15 +67,17 @@ export default defineConfigWithTheme<ThemeConfig>({  extends: baseConfig,
       {
         text: 'Alternative',
         items: [
-          { text: 'Anaracho-Capitalism', link: '/arguments/alternatives/anarcho-capitalism', 
+          {
+            text: 'Anarcho-Capitalism',
+            link: '/arguments/alternatives/anarcho-capitalism',
             items: [
-              { text: 'Objective Law and Natural Rights', link: '/arguments/alternatives/objective-law-natural-rights'},
-              { text: 'Free-Market Efficiency', link: '/arguments/alternatives/free-market-efficiency'},
-              { text: 'Voluntary Cooperation ', link: '/arguments/alternatives/voluntary-cooperation'},
+              { text: 'Objective Law and Natural Rights', link: '/arguments/alternatives/objective-law-natural-rights' },
+              { text: 'Free-Market Efficiency', link: '/arguments/alternatives/free-market-efficiency' },
+              { text: 'Voluntary Cooperation', link: '/arguments/alternatives/voluntary-cooperation' },
               { text: 'Common Misconceptions', link: '/arguments/alternatives/common-misconceptions' }
             ]
           },
-          { text: 'Conclusion', link: 'arguments/conclusion' }
+          { text: 'Conclusion', link: '/arguments/conclusion' }
         ]
       }
     ],
