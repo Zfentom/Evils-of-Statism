@@ -18,7 +18,7 @@ History answers this directly. Because a fire in an uninsured house quickly spre
 
 ## Private Courts
 
-W.I.P
+Many people use the argument: "If I own the court, wouldn't I be able to just control it?" The response is that you do not have to agree to arbitrate in a court controlled by the other party. Instead, both sides simply choose an independent third-party court that neither of them controls.
 
 ## Warlords
 
