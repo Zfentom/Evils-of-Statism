@@ -26,6 +26,14 @@ transformHead() {
   ]
 },
 
+transformHtml(html) {
+  return html.replace(
+    /<link[^>]*href=["']https?:\/\/fonts\.googleapis\.com[^"']*["'][^>]*>/gi,
+    ''
+  )
+},
+
+
   title: "Evils of Statism",
   description: "Arguments for why Statism is Evil",
   themeConfig: {
