@@ -1,7 +1,7 @@
 /* 1. Normal / Upright font */
 @font-face {
   font-family: 'IBM Plex Sans';
-  src: url('/Evils-of-Statism/fonts/IBMPlexSans-VariableFont_wdth,wght.ttf') format('truetype');
+  src: url('./fonts/IBMPlexSans-VariableFont_wdth_wght.woff2') format('woff2');
   font-style: normal;
   font-weight: 100 700;
   font-display: swap;
@@ -10,12 +10,12 @@
 /* 2. Italic font */
 @font-face {
   font-family: 'IBM Plex Sans';
-  src: url('/Evils-of-Statism/fonts/IBMPlexSans-Italic-VariableFont_wdth,wght.ttf') format('truetype');
+  src: url('./fonts/IBMPlexSans-Italic-VariableFont_wdth_wght.woff2') format('woff2');
   font-style: italic;
   font-weight: 100 700;
   font-display: swap;
 }
 
 :root {
-  --vp-font-family-base: 'IBM Plex Sans', sans-serif;
+  --vp-font-family-base: 'IBM Plex Sans', sans-serif !important;
 }

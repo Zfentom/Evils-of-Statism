@@ -11,10 +11,19 @@ export default defineConfigWithTheme<ThemeConfig>({  extends: baseConfig,
   },
   vite: {
     build: {
-      cssMinify: 'lightningcss', // or 'esbuild'
+      cssMinify: 'lightningcss',
       target: 'esnext',
       sourcemap: false,
     }
+},
+transformHead() {
+  return [
+    [
+      'style',
+      {},
+      `html, body, .VPContent, .vp-doc { font-family: 'IBM Plex Sans', sans-serif !important; }`
+    ]
+  ]
 },
 
   title: "Evils of Statism",
@@ -59,7 +68,7 @@ sidebar: [
             items: [
               { text: 'Consent and Coercion', link: '/arguments/authority-and-rights/consent-and-coercion' },
               { text: 'Monopoly on Force', link: '/arguments/authority-and-rights/monopoly-on-force' },
-              { text: 'Taxation', link: '/arguments/authority-and-rights/taxation' }
+              { text: 'Taxation as Extortion', link: '/arguments/authority-and-rights/taxation' }
             ]
           }
         ]
