@@ -83,7 +83,7 @@ sidebar: [
       },
       {
         text: 'Alternative',
-        items: [
+items: [
           {
             text: 'Anarcho-Capitalism',
             link: '/arguments/alternatives/anarcho-capitalism',
@@ -93,7 +93,11 @@ sidebar: [
               { text: 'Voluntary Cooperation', link: '/arguments/alternatives/voluntary-cooperation' },
               { text: 'Common Misconceptions', link: '/arguments/alternatives/common-misconceptions' }
             ]
-          },
+          }
+        ]
+      },
+      {
+        items: [
           { text: 'Conclusion', link: '/arguments/conclusion' }
         ]
       }
