@@ -64,7 +64,11 @@ sidebar: [
               { text: 'Market Distortions', link: '/arguments/economic-arguments/market-distortions' },
               { text: 'Regulatory Costs', link: '/arguments/economic-arguments/regulatory-costs' },
               { text: 'Rent Seeking', link: '/arguments/economic-arguments/rent-seeking' },
-              { text: 'Monopolies', link: '/arguments/economic-arguments/monopolies' },
+              { text: 'Monopolies', link: '/arguments/economic-arguments/monopolies', 
+                items: [
+                  { text: 'Intellectual Property', link: '/arguments/economic-arguments/intellectual-property' }
+                ]
+              },
               { text: 'Regulatory Capture', link: '/arguments/economic-arguments/regulatory-caputure' },
               { text: 'Public Choice Theory', link: '/arguments/economic-arguments/public-choice-theory' },
               { text: 'Inflation and Monetary Policy', link: '/arguments/economic-arguments/inflation-and-monetary-policy' }
@@ -91,7 +95,12 @@ items: [
               { text: 'Objective Law and Natural Rights', link: '/arguments/alternatives/objective-law-natural-rights' },
               { text: 'Free-Market Efficiency', link: '/arguments/alternatives/free-market-efficiency' },
               { text: 'Voluntary Cooperation', link: '/arguments/alternatives/voluntary-cooperation' },
-              { text: 'Common Misconceptions', link: '/arguments/alternatives/common-misconceptions' }
+              { text: 'Common Misconceptions', link: '/arguments/alternatives/common-misconceptions', 
+                items: [
+                  { text: 'Historical Examples', link: '/arguments/alternatives/historical-examples'  }
+                ]
+              },
+              { text: 'Transition Strategy', link: '/arguments/alternatives/transition-strategy' }
             ]
           }
         ]
