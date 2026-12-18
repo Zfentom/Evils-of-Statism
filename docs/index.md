@@ -6,6 +6,8 @@ hero:
   name: "Evils of Statism"
   text: "Arguments for why Statism is Evil"
   tagline: A breakdown of political authority, coercion, and free-market alternatives.
+  image:
+   src: "lady-justice.png"
   actions:
     - theme: brand
       text: Start Reading
