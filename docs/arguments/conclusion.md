@@ -8,12 +8,13 @@ Across each of these areas, the evidence points to the same result: the state is
 
 ## The Path Forward
 
-Removing the state does not mean removing order, law, or cooperation. Anarcho-capitalism replaces political rule with three foundational pillars:
+Removing the state does not mean removing order, law, or cooperation. Anarcho-capitalism replaces political rule with clear, peaceful principles and real-world action:
 
-* **Objective Law:** Rules are grounded in self-ownership, private property, and the Non-Aggression Principle rather than political decrees.
-* **Free-Market Efficiency:** Without regulatory barriers or central planning, open competition delivers better goods and services at lower costs.
-* **Voluntary Cooperation:** People keep full control over their resources and support one another through mutual aid and consensual exchange rather than forced taxation.
+- **Objective Law:** Rules are grounded in self-ownership, private property, and the Non-Aggression Principle rather than political decrees.
+- **Free-Market Efficiency:** Without regulatory barriers or central planning, open competition delivers better goods and services at lower costs.
+- **Voluntary Cooperation:** People keep full control over their resources and support one another through mutual aid and consensual exchange rather than forced taxation.
+- **Active Transition:** Through open debate, changing underlying philosophy, and building voluntary market alternatives, individuals can peacefully dismantle state dependency step by step.
 
 True justice and prosperity begin when individuals are free to live and trade without a coercive monopoly standing above them.
 
-> - *Those who do not respect property rights do not deserve any rights to begin with*
+> *Those who do not respect property rights do not deserve any rights to begin with.*
